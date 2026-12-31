@@ -1,0 +1,102 @@
+{
+  "astra": {
+    "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_of_PT_Astra_International_Tbk_terbaru_2025.png",
+    "rendered": "astra.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "telkom": {
+    "source": "https://www.telkom.co.id/images/logo_horizontal.svg",
+    "rendered": "telkom.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "bri": {
+    "source": "https://commons.wikimedia.org/wiki/Special:FilePath/BRI_2025.svg",
+    "rendered": "bri.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "mandiri": {
+    "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bank_Mandiri_logo_2016.svg",
+    "rendered": "mandiri.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "bca": {
+    "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bank_Central_Asia.svg",
+    "rendered": "bca.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "bni": {
+    "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bank_Negara_Indonesia_logo_%282004%29.svg",
+    "rendered": "bni.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "pertamina": {
+    "source": "https://www.pertamina.com/file/files/2025/02/pertamina-logo.svg",
+    "rendered": "pertamina.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "pln": {
+    "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_PLN.svg",
+    "rendered": "pln.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "unilever": {
+    "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Unilever_text_logo.svg",
+    "rendered": "unilever.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "danone": {
+    "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Danone_Logo.png",
+    "rendered": "danone.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "paragon": {
+    "source": "https://www.paragon-innovation.com/paragon_segitiga.png",
+    "rendered": "paragon.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "indofood": {
+    "source": "https://www.indofood.com/images/header/logo-indofood-en.png",
+    "rendered": "indofood.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "mayora": {
+    "source": "https://www.mayoraindah.co.id/assets/frontend/images/logo.png",
+    "rendered": "mayora.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "amartha": {
+    "source": "https://amartha.com/logo.svg",
+    "rendered": "amartha.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "goto": {
+    "source": "https://commons.wikimedia.org/wiki/Special:FilePath/GoTo_logo.svg",
+    "rendered": "goto.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "traveloka": {
+    "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Traveloka.png",
+    "rendered": "traveloka.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "jne": {
+    "source": "https://www.jne.co.id/cfind/source/images/logo.svg",
+    "rendered": "jne.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "indosat": {
+    "source": "https://ioh.co.id/_nuxt/logo-ioh.BliL6vXr.svg",
+    "rendered": "indosat.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "sinarmas": {
+    "source": "https://www.sinarmas.com/images/Untitled-2.png",
+    "rendered": "sinarmas.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  },
+  "kalbe": {
+    "source": "https://www.kalbe.co.id/_next/static/media/Logo-Kalbe.24d2d2d2.svg",
+    "rendered": "kalbe.webp",
+    "usage": "Independent reference; does not imply endorsement."
+  }
+}
